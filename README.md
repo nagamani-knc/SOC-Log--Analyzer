@@ -28,14 +28,14 @@ Python, Pandas, Streamlit, Requests, IP-DB API and ReportLab.
 ## Project Structure
 
 text
-SOC-Log-Analyzer/
-analyzer.py
-dashboard.py
- logs/
- sample_auth.log
-reports/
- security_report.csv
-login_timeline.csv
+SOC-Log-Analyzer/,
+analyzer.py,
+dashboard.py,
+ logs/,
+ sample_auth.log,
+reports/,
+ security_report.csv,
+login_timeline.csv,
 time_based_alerts.csv
 
  README.md
@@ -78,3 +78,6 @@ Nagamani KN
 B.Tech Graduate in Computer Science and Engineering (Cyber Security)
 
 Interested in Cybersecurity, SOC Operations, Threat Detection and Vulnerability Assessment.
+## Dashboard Preview
+
+[SOC Security Dashboard](soc-dashboard.png)
