@@ -29,19 +29,16 @@ Python, Pandas, Streamlit, Requests, IP-DB API and ReportLab.
 
 text
 SOC-Log-Analyzer/
-│
-├── analyzer.py
-├── dashboard.py
-│
-├── logs/
-│   └── sample_auth.log
-│
-├── reports/
-│   ├── security_report.csv
-│   ├── login_timeline.csv
-│   └── time_based_alerts.csv
-│
-└── README.md
+analyzer.py
+dashboard.py
+ logs/
+ sample_auth.log
+reports/
+ security_report.csv
+login_timeline.csv
+time_based_alerts.csv
+
+ README.md
 
 
 ## How to Run the Project
